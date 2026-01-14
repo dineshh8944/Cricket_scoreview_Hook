@@ -1,0 +1,32 @@
+      {
+        "course": [
+        {
+            "id":1,
+            "name":"Laptop",
+            "Price":55000,
+            "Catogory":"Electronics",
+            "inStock":true
+        },
+        {
+            "id":2,
+            "name":"mobile Phone",
+            "Price":25000,
+            "Catogory":"Electronics",
+            "inStock":false
+        },
+        {
+            "id":3,
+            "name":"Headphones",
+            "Price":2000,
+            "Catogory":"Accessories",
+            "inStock":true
+        },
+        {
+            "id":4,
+            "name":"keyBoard",
+            "Price":1500,
+            "Catogory":"Acessories",
+            "inStock":true
+        }
+    ]
+      }
